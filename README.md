@@ -41,10 +41,12 @@ Data & Visualization
 Libraries & Others  
 - Pandas  
 - NumPy  
-- Matplotlib  
+- Matplotlib
+- Seaborn  
 - Jupyter Notebook  
-- Canva / Figma (basic designing)
 
+AI Tools
+- ChatGPT 
 ---
 
 🌟 Thanks for visiting my profile!  
