@@ -21,7 +21,6 @@ Open to collaboration, discussions, and learning together.
 Feel free to reach out — happy to talk!
 
 📩 Message me on:
-- Instagram: https://www.instagram.com/sumeetpatra_18/
 - LinkedIn: www.linkedin.com/in/sumeet-patra
 - Email: patrasumeet31@gmail.com
 
